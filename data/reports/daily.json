@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-17T02:01:08.538322+00:00",
-  "finished_at": "2026-12-17T02:01:13.944768+00:00",
+  "started_at": "2026-12-18T01:11:27.285265+00:00",
+  "finished_at": "2026-12-18T01:11:28.935542+00:00",
   "total": 7,
   "ok": 7,
   "errors": 0,
@@ -11,63 +11,63 @@
       "market": "crypto",
       "status": "ok",
       "error": null,
-      "duration_ms": 138.3,
+      "duration_ms": 128.5,
       "direction": "bearish",
-      "confidence": 0.3248
+      "confidence": 0.3067
     },
     {
       "asset": "ETH",
       "market": "crypto",
       "status": "ok",
       "error": null,
-      "duration_ms": 91.1,
+      "duration_ms": 114.1,
       "direction": "bearish",
-      "confidence": 0.3066
+      "confidence": 0.2372
     },
     {
       "asset": "SOL",
       "market": "crypto",
       "status": "ok",
       "error": null,
-      "duration_ms": 113.8,
+      "duration_ms": 117.0,
       "direction": "bearish",
-      "confidence": 0.3788
+      "confidence": 0.3308
     },
     {
       "asset": "AAPL",
       "market": "us_equity",
       "status": "ok",
       "error": null,
-      "duration_ms": 4538.4,
+      "duration_ms": 815.1,
       "direction": "bearish",
-      "confidence": 0.4281
+      "confidence": 0.467
     },
     {
       "asset": "MSFT",
       "market": "us_equity",
       "status": "ok",
       "error": null,
-      "duration_ms": 177.3,
+      "duration_ms": 144.3,
       "direction": "bearish",
-      "confidence": 0.558
+      "confidence": 0.4277
     },
     {
       "asset": "GOOGL",
       "market": "us_equity",
       "status": "ok",
       "error": null,
-      "duration_ms": 165.3,
+      "duration_ms": 199.0,
       "direction": "bearish",
-      "confidence": 0.3032
+      "confidence": 0.2485
     },
     {
       "asset": "NVDA",
       "market": "us_equity",
       "status": "ok",
       "error": null,
-      "duration_ms": 181.1,
+      "duration_ms": 130.6,
       "direction": "bearish",
-      "confidence": 0.4456
+      "confidence": 0.3883
     }
   ],
   "portfolio": {
@@ -76,19 +76,19 @@
     "net_bias": -1.0,
     "direction": "bearish",
     "conviction_weights": {
-      "BTC": 0.1183,
-      "ETH": 0.1117,
-      "SOL": 0.138,
-      "AAPL": 0.156,
-      "MSFT": 0.2033,
-      "GOOGL": 0.1105,
-      "NVDA": 0.1623
+      "BTC": 0.1275,
+      "ETH": 0.0986,
+      "SOL": 0.1375,
+      "AAPL": 0.1941,
+      "MSFT": 0.1777,
+      "GOOGL": 0.1033,
+      "NVDA": 0.1614
     },
-    "diversification_score": 0.6542,
+    "diversification_score": 0.6405,
     "concentration_flags": [
       "all 7 directional views are bearish",
-      "AAPL and MSFT point the same way with +0.72 return correlation \u2014 effectively one position",
-      "BTC and ETH point the same way with +0.89 return correlation \u2014 effectively one position",
+      "AAPL and MSFT point the same way with +0.81 return correlation \u2014 effectively one position",
+      "BTC and ETH point the same way with +0.88 return correlation \u2014 effectively one position",
       "BTC and SOL point the same way with +0.86 return correlation \u2014 effectively one position",
       "ETH and SOL point the same way with +0.88 return correlation \u2014 effectively one position"
     ],
@@ -106,65 +106,65 @@
       "matrix": [
         [
           1.0,
-          -0.1424,
-          -0.0153,
-          0.4325,
-          0.7151,
-          0.2496,
-          -0.1154
+          -0.1619,
+          -0.0616,
+          0.4443,
+          0.8068,
+          0.2703,
+          -0.142
         ],
         [
-          -0.1424,
+          -0.1619,
           1.0,
-          0.8925,
-          0.3906,
-          0.0487,
-          0.1414,
-          0.8639
+          0.8801,
+          0.4036,
+          0.0765,
+          0.1609,
+          0.8631
         ],
         [
-          -0.0153,
-          0.8925,
+          -0.0616,
+          0.8801,
           1.0,
-          0.4307,
-          0.1199,
-          0.159,
-          0.8823
+          0.4116,
+          0.1379,
+          0.1639,
+          0.8828
         ],
         [
-          0.4325,
-          0.3906,
-          0.4307,
+          0.4443,
+          0.4036,
+          0.4116,
           1.0,
-          0.3902,
-          0.6132,
-          0.2926
+          0.3962,
+          0.6176,
+          0.2897
         ],
         [
-          0.7151,
-          0.0487,
-          0.1199,
-          0.3902,
+          0.8068,
+          0.0765,
+          0.1379,
+          0.3962,
           1.0,
-          0.2154,
-          0.1096
+          0.2029,
+          0.1248
         ],
         [
-          0.2496,
-          0.1414,
-          0.159,
-          0.6132,
-          0.2154,
+          0.2703,
+          0.1609,
+          0.1639,
+          0.6176,
+          0.2029,
           1.0,
-          0.0413
+          0.0503
         ],
         [
-          -0.1154,
-          0.8639,
-          0.8823,
-          0.2926,
-          0.1096,
-          0.0413,
+          -0.142,
+          0.8631,
+          0.8828,
+          0.2897,
+          0.1248,
+          0.0503,
           1.0
         ]
       ]
