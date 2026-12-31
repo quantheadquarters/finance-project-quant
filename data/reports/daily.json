@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-30T02:23:10.548313+00:00",
-  "finished_at": "2026-12-30T02:23:11.849375+00:00",
+  "started_at": "2026-12-31T02:06:39.820824+00:00",
+  "finished_at": "2026-12-31T02:06:43.514204+00:00",
   "total": 7,
   "ok": 7,
   "errors": 0,
@@ -11,43 +11,43 @@
       "market": "crypto",
       "status": "ok",
       "error": null,
-      "duration_ms": 66.0,
+      "duration_ms": 138.1,
       "direction": "bullish",
-      "confidence": 0.1941
+      "confidence": 0.1516
     },
     {
       "asset": "ETH",
       "market": "crypto",
       "status": "ok",
       "error": null,
-      "duration_ms": 52.9,
+      "duration_ms": 86.6,
       "direction": "bullish",
-      "confidence": 0.2969
+      "confidence": 0.1831
     },
     {
       "asset": "SOL",
       "market": "crypto",
       "status": "ok",
       "error": null,
-      "duration_ms": 26.6,
+      "duration_ms": 58.1,
       "direction": "bullish",
-      "confidence": 0.1896
+      "confidence": 0.2564
     },
     {
       "asset": "AAPL",
       "market": "us_equity",
       "status": "ok",
       "error": null,
-      "duration_ms": 932.6,
+      "duration_ms": 3183.8,
       "direction": "bearish",
-      "confidence": 0.1919
+      "confidence": 0.221
     },
     {
       "asset": "MSFT",
       "market": "us_equity",
       "status": "ok",
       "error": null,
-      "duration_ms": 89.5,
+      "duration_ms": 88.3,
       "direction": "neutral",
       "confidence": 0.0
     },
@@ -56,16 +56,16 @@
       "market": "us_equity",
       "status": "ok",
       "error": null,
-      "duration_ms": 65.9,
+      "duration_ms": 66.6,
       "direction": "bullish",
-      "confidence": 0.0605
+      "confidence": 0.2236
     },
     {
       "asset": "NVDA",
       "market": "us_equity",
       "status": "ok",
       "error": null,
-      "duration_ms": 66.5,
+      "duration_ms": 70.5,
       "direction": "neutral",
       "confidence": 0.0
     }
@@ -73,16 +73,16 @@
   "portfolio": {
     "signal_count": 7,
     "directional_count": 5,
-    "net_bias": 0.5886,
+    "net_bias": 0.5732,
     "direction": "bullish",
     "conviction_weights": {
-      "BTC": 0.208,
-      "ETH": 0.3182,
-      "SOL": 0.2032,
-      "AAPL": 0.2057,
-      "GOOGL": 0.0648
+      "BTC": 0.1464,
+      "ETH": 0.1768,
+      "SOL": 0.2476,
+      "AAPL": 0.2134,
+      "GOOGL": 0.2159
     },
-    "diversification_score": 0.6273,
+    "diversification_score": 0.622,
     "concentration_flags": [
       "BTC and ETH point the same way with +0.89 return correlation \u2014 effectively one position",
       "BTC and SOL point the same way with +0.88 return correlation \u2014 effectively one position",
@@ -100,37 +100,37 @@
       "matrix": [
         [
           1.0,
-          -0.0792,
-          -0.0458,
-          0.3967,
-          -0.2046
+          -0.0896,
+          -0.0553,
+          0.401,
+          -0.2103
         ],
         [
-          -0.0792,
+          -0.0896,
           1.0,
-          0.885,
-          0.01,
-          0.8774
+          0.8892,
+          -0.0053,
+          0.8771
         ],
         [
-          -0.0458,
-          0.885,
+          -0.0553,
+          0.8892,
           1.0,
-          -0.0963,
-          0.9014
+          -0.116,
+          0.8992
         ],
         [
-          0.3967,
-          0.01,
-          -0.0963,
+          0.401,
+          -0.0053,
+          -0.116,
           1.0,
-          -0.2301
+          -0.2369
         ],
         [
-          -0.2046,
-          0.8774,
-          0.9014,
-          -0.2301,
+          -0.2103,
+          0.8771,
+          0.8992,
+          -0.2369,
           1.0
         ]
       ]
